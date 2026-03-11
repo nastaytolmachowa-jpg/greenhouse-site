@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GreenHouse</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+  <div class="logo">
+Зелёный дворик
+</div>
+    <nav>
+      <a href="#catalog">Каталог</a>
+      <a href="#about">О нас</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Искусство зелёной жизни</h1>
+    <p>Ротанговые кашпо и растения из собственной теплицы</p>
+    <a href="#catalog" class="btn">Смотреть каталог</a>
+  </div>
+
+  <div class="hero-image">
+    <img src="images/hero.jpg" alt="Ротанговое кашпо">
+  </div>
+</section>
+<section class="about-section reveal">
+  <div class="about-container">
+    <div class="about-text">
+      <h2>Наша теплица</h2>
+      <p>
+        Мы выращиваем растения в собственной теплице и создаём
+        ротанговые кашпо вручную. Каждое изделие — это сочетание
+        природы и заботы.
+      </p>
+      <a href="#catalog" class="btn">Перейти в каталог</a>
+    </div>
+
+    <div class="about-image">
+      <img src="images/greenhouse.jpg" alt="Теплица">
+    </div>
+  </div>
+</section>
+
+<section id="catalog" class="catalog-section">
+<h2 class="catalog-title">Каталог</h2>
+<div class="catalog-grid">
+<a href="pots.html" class="category-card">
+<img src="images/pot.png">
+<h3>Кашпо</h3>
+</a>
+<a href="petunia.html" class="category-card">
+<img src="images/petunia.png">
+<h3>Каскадиасы</h3>
+</a>
+<a href="pots.html" class="category-card">
+<img src="images/вербена.png">
+<h3>Вербена</h3>
+</a>
+<a href="pots.html" class="category-card">
+<img src="images/Лобелия.png">
+<h3>Лобелия</h3>
+</a>
+<a href="pots.html" class="category-card">
+<img src="images/Калибрахоа.png">
+<h3>Калибрахоа</h3>
+</a>
+<a href="pots.html" class="category-card">
+<img src="images/остики.png">
+<h3>Остеоспермум</h3>
+</a>
+</div>
+</section>
+<section id="contact" class="contact">
+  <h2>Оформить заказ</h2>
+  <form>
+    <input type="text" placeholder="Ваше имя">
+    <input type="tel" placeholder="Телефон">
+    <textarea placeholder="Комментарий"></textarea>
+    <button type="submit">Отправить</button>
+  </form>
+</section>
+<script>
+  function revealOnScroll() {
+    const reveals = document.querySelectorAll(".reveal");
+
+    reveals.forEach((el) => {
+      const windowHeight = window.innerHeight;
+      const elementTop = el.getBoundingClientRect().top;
+      const elementVisible = 100;
+
+      if (elementTop < windowHeight - elementVisible) {
+        el.classList.add("active");
+      }
+    });
+  }
+
+  window.addEventListener("scroll", revealOnScroll);
+  revealOnScroll();
+</script>
+</body>
+</html>
